@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+
+
+@media (min-width: 1024px) {
+  .el-dialog-body {
+    overflow-y: auto; /* still scrollable */
+    scrollbar-width: none; /* Firefox */
+  }
+
+  .el-dialog-body::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+  }
+}
+
+@media (min-width: 1024px) {
+  .gallery-flexbox {
+    /* For Firefox */
+    scrollbar-color: #333 #f0f0f0; /* thumb and track color */
+    scrollbar-width: thin;
+  }
+
+  /* For WebKit browsers (Chrome, Safari, Edge) */
+  .gallery-flexbox::-webkit-scrollbar {
+    width: 12px; /* Set the width of the scrollbar */
+  }
+  .gallery-flexbox::-webkit-scrollbar-track {
+    background: #f0f0f015; /* Color of the track */
+    color:aquamarine;
+  }
+  .gallery-flexbox::-webkit-scrollbar-thumb {
+    background-color: #333; /* Color of the thumb */
+    border-radius: 20px; /* Optional: adds rounded corners */
+    border: 3px solid #f0f0f009; /* Optional: creates padding around the thumb */
+  }
+}

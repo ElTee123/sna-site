@@ -413,7 +413,7 @@
                         </div>
 
                     </div>
-                    <div><p class=" text-pretty text-red-300 px-10 text-center lg:hidden">swipe<br>→</p> </div>
+                    <div><p class=" text-pretty text-red-400 px-10 text-center lg:hidden">swipe<br>→</p> </div>
                     <!--End of flexbox-->
 
                 </div>
